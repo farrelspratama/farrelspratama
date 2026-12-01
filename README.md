@@ -4,9 +4,9 @@
 </p>
 
 <p align="center">
-  <a href="https://GANTI-DENGAN-URL-ANDA.vercel.app"><img src="https://img.shields.io/badge/Portofolio-B0926A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portofolio"/></a>
-  <a href="https://www.linkedin.com/in/GANTI-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:GANTI@EMAIL.COM"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://farrelspratama.vercel.app/"><img src="https://img.shields.io/badge/Portofolio-B0926A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portofolio"/></a>
+  <a href="https://www.linkedin.com/in/farrelspratama/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:farrelsetiapratama43@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ## 🔭 Tentang saya
@@ -30,12 +30,11 @@
 ## 📌 Proyek pilihan
 | Proyek | Ringkasan |
 |---|---|
-| **TechStore: Dashboard & Analisis Margin** | Dashboard Looker Studio dan laporan strategis margin penjualan Jawa Barat 2025 (proyek pelatihan) |
-| **Bike Sharing Analysis & Dashboard** | EDA, data cleaning, dan dashboard Streamlit dengan Python |
+| [**Bike Sharing Analysis & Dashboard**](https://github.com/farrelspratama/bike_sharing_analysis) | EDA, data cleaning, dan dashboard Streamlit dengan Python |
 | [**Codeventure**](https://github.com/farrelspratama/Codeventure) | Game edukasi pemrograman |
-| **Life-Trans** | Aplikasi web dengan peta HERE Maps dan MySQL |
+| [**Altaayirat**](https://github.com/farrelspratama/Altaayirat) | Aplikasi web untuk pemesanan tiket pesawat dengan Laravel dan MySQL |
 
-➡️ Selengkapnya di [portofolio saya](farrelspratama.vercel.app)
+➡️ Selengkapnya di [portofolio saya](https://github.com/farrelspratama/Portofolio)
 
 ## 📫 Mari terhubung
 Terbuka untuk peluang magang, kerja, dan kolaborasi di bidang data.
